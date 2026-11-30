@@ -1,11 +1,13 @@
-# Reference this view as my_db_main__zara
+# Reference this view as my_db__my_db_main__zara_r3
 label: One two three four
 description: ""
 tags: []
 
 catalog: my_db
 schema: main
+folder: my_db/main
 table_name: zara
+renamed_from: my_db_main__zara
 
 dimensions:
   brand: {}
