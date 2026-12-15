@@ -1,9 +1,0 @@
-base_view: my_db_main__zara
-label: ZZ repro 90039
-
-fields: [ my_db_main__zara.section, my_db_main__zara.total_sales_volume ]
-access_filters:
-  - field: my_db_main__zara.section
-    user_attribute: extension_attribute
-
-joins: {}
