@@ -1,6 +1,6 @@
 default_numeric_locale: fi_FI
 
-default_row_limit: 1000
+default_row_limit: 1001
 
 access_grants:
   testing:
